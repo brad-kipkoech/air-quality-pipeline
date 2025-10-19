@@ -1,0 +1,8 @@
+requests
+pymongo
+pandas
+python-dotenv
+confluent-kafka
+cassandra-driver
+pytz
+apscheduler
